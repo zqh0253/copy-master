@@ -24,7 +24,7 @@ A lightweight, native macOS clipboard manager inspired by [Paste](https://pastea
 Requires **Xcode Command Line Tools** (or Xcode) and **macOS 13+**.
 
 ```bash
-git clone https://github.com/yourname/CopyMaster.git
+git clone https://github.com/zqh0253/CopyMaster.git
 cd CopyMaster
 bash build_app.sh
 ```
